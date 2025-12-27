@@ -1,6 +1,7 @@
-def main():
-    print("Hello from zyl-test-model!")
+from modelscope import snapshot_download
 
+snapshot_download("BAAI/bge-reranker-base",cache_dir="./models")
 
-if __name__ == "__main__":
-    main()
+# from FlagEmbedding import FlagAutoModel
+
+# FlagAutoModel.from_finetuned
